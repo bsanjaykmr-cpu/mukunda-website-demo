@@ -1,5 +1,5 @@
 /**
- * SOWJI'S MUKUNDA - Heritage Silks & Designer Wear
+ * MUKUNDA - Heritage Silks & Designer Wear
  * Application Controller with Strict Role-Based Pricing Architecture:
  * - Default: Retail / Customer View (100% clean, zero dealer references)
  * - Protected: Dealer / Reseller Mode (PIN Authenticated: '2026' or 'MUKUNDA')
@@ -144,11 +144,11 @@ document.addEventListener('DOMContentLoaded', () => {
       
       let waMsg = '';
       if (isDealerMode) {
-        waMsg = encodeURIComponent(`Namaste Sowji Garu! Dealer Order (PIN Verified): ${slide.title} (Retail: ₹${slide.customerPrice} | Dealer Price: ₹${slide.dealerPrice})`);
+        waMsg = encodeURIComponent(`MUKUNDA demo dealer enquiry: ${slide.title} (Retail: ₹${slide.customerPrice} | Dealer Price: ₹${slide.dealerPrice})`);
       } else {
-        waMsg = encodeURIComponent(`Namaste Sowji Garu! Please share video details and availability of: ${slide.title} (Price: ₹${slide.customerPrice})`);
+        waMsg = encodeURIComponent(`MUKUNDA demo product enquiry: ${slide.title} (Price: ₹${slide.customerPrice})`);
       }
-      const waUrl = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${waMsg}`;
+      const waUrl = '#';
 
       // In Retail Mode: Show ONLY standard price and strike-through MRP. HIDE all dealer hints!
       // In Dealer Mode: Show Retail Customer Price, Your Dealer Price, and Dealer Margin Pill.
@@ -299,7 +299,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ==========================================================================
      3. DEALER & RESELLER ACCESS CONTROLLER (PIN PROTECTED MODAL)
      ========================================================================== */
-  const VALID_DEALER_PINS = ['2026', 'MUKUNDA', 'MUKUNDA2026', 'SOWJI'];
+  const VALID_DEALER_PINS = ['2026', 'MUKUNDA', 'MUKUNDA2026'];
 
   const openDealerModal = () => {
     if (!DOM.dealerAuthModal) return;
@@ -580,7 +580,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let whatsappText = '';
       if (isDealerMode) {
         whatsappText = encodeURIComponent(
-          `Namaste Sowji Garu! Dealer Order (PIN Verified) - Dealer Price: ₹${prod.dealerPrice}\n` +
+          `MUKUNDA demo dealer enquiry - Dealer Price: ₹${prod.dealerPrice}\n` +
           `*Saree:* ${prod.name}\n` +
           `*Retail Customer Price:* ₹${prod.price}\n` +
           `*Your Margin:* ₹${prod.dealerDiscount} / Saree\n` +
@@ -588,13 +588,13 @@ document.addEventListener('DOMContentLoaded', () => {
         );
       } else {
         whatsappText = encodeURIComponent(
-          `Namaste Sowji Garu! I want to order from Brand Mukunda:\n` +
+          `MUKUNDA demo product enquiry:\n` +
           `*Saree:* ${prod.name}\n` +
           `*Price:* ₹${prod.price}\n` +
           `*Ref Image:* ${prod.images.primary}`
         );
       }
-      const whatsappUrl = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${whatsappText}`;
+      const whatsappUrl = '#';
 
       return `
         <article class="product-card reveal-fade" data-id="${prod.id}">
@@ -993,7 +993,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let message = '';
     if (state.isDealer) {
-      message = `Namaste Sowji Garu! Dealer Order (PIN Verified):\n\n`;
+      message = `MUKUNDA demo dealer enquiry:\n\n`;
       state.cart.forEach((item, idx) => {
         const itemDealer = getItemDealerPrice(item);
         message += `${idx + 1}. ${item.name} (${item.option}) x ${item.quantity} = ₹${itemDealer * item.quantity}\n`;
@@ -1005,7 +1005,7 @@ document.addEventListener('DOMContentLoaded', () => {
       message += `*Wholesale Pay Total:* ₹${finalTotal}\n\n`;
       message += `Please confirm availability and dispatch details.`;
     } else {
-      message = `Namaste Sowji Garu! I want to order from Brand Mukunda:\n\n`;
+      message = `MUKUNDA demo product enquiry:\n\n`;
       state.cart.forEach((item, idx) => {
         const itemRetail = getItemRetailPrice(item);
         message += `${idx + 1}. ${item.name} (${item.option}) x ${item.quantity} = ₹${itemRetail * item.quantity}\n`;
@@ -1016,7 +1016,7 @@ document.addEventListener('DOMContentLoaded', () => {
       message += `Please share payment details and dispatch confirmation.`;
     }
 
-    const waUrl = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+    const waUrl = '#';
     window.open(waUrl, '_blank');
   };
 
@@ -1068,7 +1068,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let whatsappText = '';
     if (isDealerMode) {
       whatsappText = encodeURIComponent(
-        `Namaste Sowji Garu! Dealer Order (PIN Verified) - Dealer Price: ₹${prod.dealerPrice}\n` +
+        `MUKUNDA demo dealer enquiry - Dealer Price: ₹${prod.dealerPrice}\n` +
         `*Saree:* ${prod.name}\n` +
         `*Retail Customer Price:* ₹${prod.price}\n` +
         `*Your Margin:* ₹${prod.dealerDiscount} / Saree\n` +
@@ -1076,13 +1076,13 @@ document.addEventListener('DOMContentLoaded', () => {
       );
     } else {
       whatsappText = encodeURIComponent(
-        `Namaste Sowji Garu! I want to order from Brand Mukunda:\n` +
+        `MUKUNDA demo product enquiry:\n` +
         `*Saree:* ${prod.name}\n` +
         `*Price:* ₹${prod.price}\n` +
         `*Ref Image:* ${prod.images.primary}`
       );
     }
-    const whatsappUrl = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${whatsappText}`;
+    const whatsappUrl = '#';
 
     // Quick View Pricing Markup:
     // Retail View: ONLY Standard Retail Price and strike-through MRP. Zero dealer hints!
@@ -1293,7 +1293,7 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.addEventListener('click', (e) => {
         e.preventDefault();
         const msg = encodeURIComponent(SITE_CONFIG.whatsappDefaultMsg);
-        const url = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${msg}`;
+        const url = '#';
         window.open(url, '_blank');
       });
     });
