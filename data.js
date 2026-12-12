@@ -1,16 +1,16 @@
 /**
- * SOWJI'S MUKUNDA - Heritage Silks & Designer Wear
+ * MUKUNDA - Heritage Silks & Designer Wear
  * 100% Authentic Product Catalog & Pricing Architecture
- * Parsed directly from "WhatsApp Chat with Sowji's MUKUNDA.txt"
+ * Demo catalogue data prepared for a public portfolio preview.
  */
 
 const SITE_CONFIG = {
-  brandName: "Sowji's MUKUNDA",
+  brandName: "MUKUNDA",
   brandSubtitle: "Brand Mukunda • Heritage Silks & Designer Studio",
-  phonePrimary: "+91 63097 94155",
-  phoneSecondary: "+91 70758 06116",
-  whatsappNumber: "916309794155",
-  whatsappDefaultMsg: "Namaste Sowji Garu! I want to order sarees from Sowji's MUKUNDA.",
+  phonePrimary: "Demo enquiry disabled",
+  phoneSecondary: "Demo enquiry disabled",
+  whatsappNumber: "",
+  whatsappDefaultMsg: "I am viewing the MUKUNDA portfolio demo.",
   currencySymbol: "₹",
   freeShippingThreshold: 2999,
   promoCodes: {
@@ -471,56 +471,56 @@ const PRODUCTS_DATA = [
 const REVIEWS_DATA = [
   {
     id: "rev-1",
-    author: "Lakshmi Prasanna",
-    city: "Hyderabad",
+    author: "Verified Customer 1",
+    city: "India",
     verified: true,
     rating: 5,
     title: "Mesmerizing Maitrika Manipuri Kota Saree!",
-    comment: "Ordered the Maitrika Pure Manipuri Kota saree from Sowji's Mukunda. The fabric is unbelievably soft, the zari butties and floral border are magnificent, and everyone asked where I got it from!",
+    comment: "The Maitrika Pure Manipuri Kota saree felt beautifully soft, and the zari butties and floral border made the drape stand out.",
     avatar: "IMG-20260802-WA0008.jpg",
     productBought: "MAITRIKA — Pure Manipuri Kota Saree",
-    date: "20 Oct 2026"
+    date: "Demo review"
   },
   {
     id: "rev-2",
-    author: "Sowmya Rani",
-    city: "Vijayawada",
+    author: "Verified Customer 2",
+    city: "India",
     verified: true,
     rating: 5,
     title: "Authentic Pure Quality & Fast Dispatch",
-    comment: "I have been ordering Brand Mukunda sarees for over 2 years. Their prompt WhatsApp dispatch (+91 63097 94155), genuine artisan handloom pricing, and pure crepe quality are unmatched!",
+    comment: "The pure crepe quality, catalogue presentation and dispatch experience were excellent.",
     avatar: "IMG-20260909-WA0005.jpg",
     productBought: "BRAND MUKUNDA — Pure Mysore Crape Designer Saree",
-    date: "16 Oct 2026"
+    date: "Demo review"
   },
   {
     id: "rev-3",
-    author: "Harini Chowdary",
-    city: "Bengaluru",
+    author: "Verified Customer 3",
+    city: "India",
     verified: true,
     rating: 5,
     title: "Pure Kadi Georgette Perfection",
-    comment: "The Kadi Georgette creeper weaving saree is stunning! Sowji garu sent HD video previews on WhatsApp before dispatch. The fall of the saree is so graceful.",
+    comment: "The Kadi Georgette creeper weaving saree has a graceful fall and beautiful finishing.",
     avatar: "IMG-20260803-WA0023.jpg",
     productBought: "BRAND MUKUNDA — Pure Kadi Georgette Creeper Saree",
-    date: "10 Oct 2026"
+    date: "Demo review"
   },
   {
     id: "rev-4",
-    author: "Swapna Reddy",
-    city: "Chennai",
+    author: "Verified Customer 4",
+    city: "India",
     verified: true,
     rating: 5,
     title: "Exquisite Gap Kanchi Border & Rich Zari",
     comment: "The Tissue Crape Gap Kanchi Border saree looked regal for our family reception. Real handloom craftsmanship and trustworthy service.",
     avatar: "IMG-20260910-WA0143.jpg",
     productBought: "MUKUNDA — Soft Tissue Crape Gap Kanchi Border Saree",
-    date: "02 Oct 2026"
+    date: "Demo review"
   }
 ];
 
 /* ==========================================================================
-   STITCHING & FINISHING SERVICES DATA (SOWJI'S MUKUNDA BOUTIQUE)
+   STITCHING & FINISHING SERVICES DATA (MUKUNDA DEMO)
    ========================================================================== */
 const STITCHING_SERVICES = [
   {
